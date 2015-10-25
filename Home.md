@@ -12,3 +12,8 @@ TODO
 | 676 | Fairy tale author | [link](https://www.youtube.com/watch?v=EdbtYBtNHRA) |  |
 | 997 | Negative Thinking | [link](https://www.youtube.com/watch?v=jdKgA928x08) |  |
 | 1081 | Buddhism | [link](https://www.youtube.com/watch?v=afD0MeWHHZs) |  |
+
+Abbreviation
+* ko: Korean
+* en: English
+* fr: French
